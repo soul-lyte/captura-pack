@@ -1,0 +1,1 @@
+{"texture_size":[256,128],"elements":[{"from":[8,2.5,3.5],"to":[8,13.5,12.5],"faces":{"east":{"uv":[1.875,11.25,2.4375,12.625],"texture":"#0"},"west":{"uv":[2.4375,11.25,3,12.625],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/arcanine_shiny","particle":"captura:item/creature/arcanine_shiny"}}

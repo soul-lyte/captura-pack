@@ -1,0 +1,1 @@
+{"texture_size":[256,256],"elements":[{"from":[3.4955,8,4.3145],"to":[12.5045,8,11.6855],"faces":{"up":{"uv":[15.0625,2.25,14.375,1.6875],"texture":"#0"},"down":{"uv":[15.75,1.6875,15.0625,2.25],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/articuno_shiny","particle":"captura:item/creature/articuno_shiny"}}

@@ -1,0 +1,1 @@
+{"texture_size":[64,64],"elements":[{"from":[6.365,7.49,7.99],"to":[9.635,8.51,8.01],"faces":{"south":{"uv":[0.8125,3,1.625,3.25],"texture":"#0"},"north":{"uv":[0,3,0.8125,3.25],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/weezing","particle":"captura:item/creature/weezing"}}

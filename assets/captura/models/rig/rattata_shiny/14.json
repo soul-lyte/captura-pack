@@ -1,0 +1,1 @@
+{"texture_size":[64,32],"elements":[{"from":[8,6,5.5],"to":[8,10,10.5],"faces":{"east":{"uv":[5.5,3,6.75,5],"texture":"#0"},"west":{"uv":[6.75,3,8,5],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/rattata_shiny","particle":"captura:item/creature/rattata_shiny"}}

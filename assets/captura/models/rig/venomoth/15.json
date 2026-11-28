@@ -1,0 +1,1 @@
+{"texture_size":[64,64],"elements":[{"from":[4,3,8],"to":[12,13,8],"faces":{"south":{"uv":[12,8,14,10.5],"texture":"#0"},"north":{"uv":[10,8,12,10.5],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/venomoth","particle":"captura:item/creature/venomoth"}}

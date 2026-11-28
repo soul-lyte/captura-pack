@@ -1,0 +1,1 @@
+{"texture_size":[128,64],"elements":[{"from":[8,7.5,6],"to":[8,8.5,10],"faces":{"east":{"uv":[8.875,7.5,9.375,7.75],"texture":"#0"},"west":{"uv":[9.375,7.5,9.875,7.75],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/raichu_shiny","particle":"captura:item/creature/raichu_shiny"}}

@@ -1,0 +1,1 @@
+{"texture_size":[64,64],"elements":[{"from":[8,5.5,6.5],"to":[8,10.5,9.5],"faces":{"east":{"uv":[5,4.75,5.75,6],"texture":"#0"},"west":{"uv":[5.75,4.75,6.5,6],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/ponyta","particle":"captura:item/creature/ponyta"}}

@@ -1,0 +1,1 @@
+{"texture_size":[256,256],"elements":[{"from":[6.8125,8,2.3],"to":[9.1875,8,13.7],"faces":{"up":{"uv":[2.1875,4.6875,1.875,3.1875],"texture":"#0"},"down":{"uv":[2.5,3.1875,2.1875,4.6875],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/zapdos_shiny","particle":"captura:item/creature/zapdos_shiny"}}

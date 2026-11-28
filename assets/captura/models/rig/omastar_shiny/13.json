@@ -1,0 +1,1 @@
+{"texture_size":[64,64],"elements":[{"from":[6,7.5,8],"to":[10,8.5,8],"faces":{"south":{"uv":[1,3,2,3.25],"texture":"#0"},"north":{"uv":[0,3,1,3.25],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/omastar_shiny","particle":"captura:item/creature/omastar_shiny"}}

@@ -1,0 +1,1 @@
+{"texture_size":[256,256],"elements":[{"from":[8,5.9475,5.9475],"to":[8,10.0525,10.0525],"faces":{"east":{"uv":[10.875,7.5,11.1875,7.8125],"texture":"#0"},"west":{"uv":[11.1875,7.5,11.5,7.8125],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/blastoise","particle":"captura:item/creature/blastoise"}}

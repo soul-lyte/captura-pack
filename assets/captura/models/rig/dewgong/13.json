@@ -1,0 +1,1 @@
+{"texture_size":[128,128],"elements":[{"from":[5,8,4],"to":[11,8,12],"faces":{"up":{"uv":[8.125,15.875,7.375,14.875],"texture":"#0"},"down":{"uv":[8.875,14.875,8.125,15.875],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/dewgong","particle":"captura:item/creature/dewgong"}}

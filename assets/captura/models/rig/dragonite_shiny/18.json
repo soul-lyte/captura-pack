@@ -1,0 +1,1 @@
+{"texture_size":[256,128],"elements":[{"from":[2.676,-1.196,8],"to":[13.324,17.196,8],"faces":{"south":{"uv":[15.75,10.625,15.0625,13],"texture":"#0"},"north":{"uv":[15.0625,10.625,14.375,13],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/dragonite_shiny","particle":"captura:item/creature/dragonite_shiny"}}

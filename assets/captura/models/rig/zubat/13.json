@@ -1,0 +1,1 @@
+{"texture_size":[64,64],"elements":[{"from":[5.5,2.5,8],"to":[10.5,13.5,8],"faces":{"south":{"uv":[10.5,13,11.75,15.75],"texture":"#0"},"north":{"uv":[9.25,13,10.5,15.75],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/zubat","particle":"captura:item/creature/zubat"}}

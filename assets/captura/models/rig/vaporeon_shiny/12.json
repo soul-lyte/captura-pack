@@ -1,0 +1,1 @@
+{"texture_size":[128,64],"elements":[{"from":[5,8,4],"to":[11,8,12],"faces":{"up":{"uv":[14.25,9,15,7],"texture":"#0"},"down":{"uv":[15,7,15.75,9],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/vaporeon_shiny","particle":"captura:item/creature/vaporeon_shiny"}}

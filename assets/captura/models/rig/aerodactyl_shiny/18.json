@@ -1,0 +1,1 @@
+{"texture_size":[256,256],"elements":[{"from":[0.8056,7.9856,0.0876],"to":[15.1944,8.0144,15.9124],"faces":{"up":{"uv":[7.875,6.625,6.625,5.25],"texture":"#0"},"down":{"uv":[9.125,5.25,7.875,6.625],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/aerodactyl_shiny","particle":"captura:item/creature/aerodactyl_shiny"}}

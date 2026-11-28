@@ -1,0 +1,1 @@
+{"texture_size":[64,64],"elements":[{"from":[7.99,4.99,3.99],"to":[8.01,11.01,12.01],"rotation":{"origin":[8,8,8],"x":0,"y":0,"z":45},"faces":{"east":{"uv":[9,7.5,7,9],"texture":"#0"},"west":{"uv":[7,7.5,5,9],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/tentacool_shiny","particle":"captura:item/creature/tentacool_shiny"}}

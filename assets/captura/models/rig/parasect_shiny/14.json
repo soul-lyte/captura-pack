@@ -1,0 +1,1 @@
+{"texture_size":[128,64],"elements":[{"from":[5.5,7.5,8],"to":[10.5,8.5,8],"faces":{"south":{"uv":[10.25,3,9.625,3.25],"texture":"#0"},"north":{"uv":[9.625,3,9,3.25],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/parasect_shiny","particle":"captura:item/creature/parasect_shiny"}}

@@ -1,0 +1,1 @@
+{"texture_size":[128,128],"elements":[{"from":[8,2.5,2.5],"to":[8,13.5,13.5],"rotation":{"origin":[8,8,8],"x":-17.5,"y":-12.5,"z":5},"faces":{"east":{"uv":[3,11.75,4.375,13.125],"texture":"#0"},"west":{"uv":[4.375,11.75,5.75,13.125],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/rhyhorn","particle":"captura:item/creature/rhyhorn"}}

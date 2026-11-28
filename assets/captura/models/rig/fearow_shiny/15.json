@@ -1,0 +1,1 @@
+{"texture_size":[256,256],"elements":[{"from":[5.777,6.632,8],"to":[10.223,9.368,8],"faces":{"south":{"uv":[12.0625,7.6875,12.875,8.1875],"texture":"#0"},"north":{"uv":[11.25,7.6875,12.0625,8.1875],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/fearow_shiny","particle":"captura:item/creature/fearow_shiny"}}

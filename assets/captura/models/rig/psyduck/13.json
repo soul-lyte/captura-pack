@@ -1,0 +1,1 @@
+{"texture_size":[64,64],"elements":[{"from":[7.5,6,8],"to":[8.5,10,8],"faces":{"south":{"uv":[6.75,3.75,7,4.75],"texture":"#0"},"north":{"uv":[6.5,3.75,6.75,4.75],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/psyduck","particle":"captura:item/creature/psyduck"}}

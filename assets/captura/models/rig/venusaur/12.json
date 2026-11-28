@@ -1,0 +1,1 @@
+{"texture_size":[256,256],"elements":[{"from":[6.482,7.6205,8],"to":[9.518,8.3795,8],"faces":{"south":{"uv":[5.875,6.625,6.125,6.6875],"texture":"#0"},"north":{"uv":[5.625,6.625,5.875,6.6875],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/venusaur","particle":"captura:item/creature/venusaur"}}

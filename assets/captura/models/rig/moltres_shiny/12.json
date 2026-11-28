@@ -1,0 +1,1 @@
+{"texture_size":[256,256],"elements":[{"from":[8,4.058,5.0435],"to":[8,11.942,10.9565],"faces":{"east":{"uv":[11.0625,7,11.625,7.75],"texture":"#0"},"west":{"uv":[11.625,7,12.1875,7.75],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/moltres_shiny","particle":"captura:item/creature/moltres_shiny"}}

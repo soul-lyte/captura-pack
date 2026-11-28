@@ -1,0 +1,1 @@
+{"texture_size":[128,128],"elements":[{"from":[6,8,3.5],"to":[10,8,12.5],"faces":{"up":{"uv":[10.75,5.125,11.25,4],"texture":"#0"},"down":{"uv":[11.25,4,11.75,5.125],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/sandslash_shiny","particle":"captura:item/creature/sandslash_shiny"}}

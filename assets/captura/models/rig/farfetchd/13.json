@@ -1,0 +1,1 @@
+{"texture_size":[64,64],"elements":[{"from":[6.51,8.01,7.01],"to":[9.49,7.99,8.99],"faces":{"up":{"uv":[9.5,8,8.75,7.5],"texture":"#0"},"down":{"uv":[10.25,7.5,9.5,8],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/farfetchd","particle":"captura:item/creature/farfetchd"}}

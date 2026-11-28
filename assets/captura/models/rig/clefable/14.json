@@ -1,0 +1,1 @@
+{"texture_size":[128,64],"elements":[{"from":[8,2.5,1.5],"to":[8,13.5,14.5],"faces":{"east":{"uv":[9.375,13.25,11,16],"texture":"#0"},"west":{"uv":[11,13.25,12.625,16],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/clefable","particle":"captura:item/creature/clefable"}}

@@ -1,0 +1,1 @@
+{"texture_size":[256,256],"elements":[{"from":[8,5,-2],"to":[8,11,18],"faces":{"east":{"uv":[3.875,4.25,5.125,4.625],"texture":"#0"},"west":{"uv":[5.125,4.25,6.375,4.625],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/scyther_shiny","particle":"captura:item/creature/scyther_shiny"}}

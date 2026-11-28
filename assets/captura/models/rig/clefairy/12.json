@@ -1,0 +1,1 @@
+{"texture_size":[128,64],"elements":[{"from":[8,4,4.5],"to":[8,12,11.5],"faces":{"east":{"uv":[8.125,14,9,16],"texture":"#0"},"west":{"uv":[9,14,9.875,16],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/clefairy","particle":"captura:item/creature/clefairy"}}

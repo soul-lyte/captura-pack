@@ -1,0 +1,1 @@
+{"texture_size":[256,256],"elements":[{"from":[6.5,8,1],"to":[9.5,8,15],"faces":{"up":{"uv":[3.3125,6.125,3.125,5.25],"texture":"#0"},"down":{"uv":[3.5,5.25,3.3125,6.125],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/pidgeot_shiny","particle":"captura:item/creature/pidgeot_shiny"}}

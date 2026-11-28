@@ -1,0 +1,1 @@
+{"texture_size":[64,128],"elements":[{"from":[6,8,6],"to":[10,8,10],"faces":{"up":{"uv":[3.75,15.125,4.75,14.625],"texture":"#0"},"down":{"uv":[4.75,14.625,5.75,15.125],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/gloom_shiny","particle":"captura:item/creature/gloom_shiny"}}

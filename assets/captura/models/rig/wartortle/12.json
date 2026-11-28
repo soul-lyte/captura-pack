@@ -1,0 +1,1 @@
+{"texture_size":[128,64],"elements":[{"from":[8,3,5.5],"to":[8,13,10.5],"faces":{"east":{"uv":[14.625,5,15.25,7.5],"texture":"#0"},"west":{"uv":[15.25,5,15.875,7.5],"texture":"#0"}}}],"textures":{"0":"captura:item/creature/wartortle","particle":"captura:item/creature/wartortle"}}
